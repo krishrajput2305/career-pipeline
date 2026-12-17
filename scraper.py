@@ -28,7 +28,7 @@ UA = (
     "(KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 )
 STUDENT = re.compile(
-    r"\bintern(s|ship|ships)?\b|\bco-?op\b|\bstudent|\bsummer\s+20\d\d|\bstagiaire\b",
+    r"\bintern(s|ship|ships)?\b|\bco-?op\b|\bstudent|\bsummer\s+20\d\d|\bsummer\s+(analyst|associate)|\bstagiaire\b",
     re.I,
 )
 JOB_LINK = re.compile(
