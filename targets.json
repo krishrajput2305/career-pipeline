@@ -1,10 +1,9 @@
 [
   {
     "company": "NVIDIA",
-    "type": "workday",
-    "tenant": "nvidia",
-    "wd": "wd5",
-    "site": "NVIDIAExternalCareerSite",
+    "type": "eightfold",
+    "base": "https://jobs.nvidia.com",
+    "domain": "nvidia.com",
     "fallback_url": "https://jobs.nvidia.com/careers?query=intern"
   },
   {
@@ -40,5 +39,50 @@
     "company": "Microsoft",
     "type": "browser",
     "url": "https://careers.microsoft.com/students/"
+  },
+  {
+    "company": "KPMG Canada",
+    "type": "browser",
+    "url": "https://careers.kpmg.ca/students"
+  },
+  {
+    "company": "EY Canada",
+    "type": "browser",
+    "url": "https://careers.ey.com/ey/search/?q=intern&locationsearch=Canada"
+  },
+  {
+    "company": "PwC Canada",
+    "type": "browser",
+    "url": "https://jobs-ca.pwc.com/campus/ca/en/search-results"
+  },
+  {
+    "company": "Accenture",
+    "type": "browser",
+    "url": "https://www.accenture.com/ca-en/careers/jobsearch?jk=intern"
+  },
+  {
+    "company": "Capital One Canada",
+    "type": "browser",
+    "url": "https://www.capitalonecareers.com/search-jobs/intern/Canada"
+  },
+  {
+    "company": "Teck Resources",
+    "type": "browser",
+    "url": "https://jobs.teck.com/search/?q=student"
+  },
+  {
+    "company": "BMO",
+    "type": "browser",
+    "url": "https://jobs.bmo.com/ca/en/search-results?keywords=intern"
+  },
+  {
+    "company": "TELUS",
+    "type": "browser",
+    "url": "https://careers.telus.com/search/?q=intern"
+  },
+  {
+    "company": "lululemon",
+    "type": "browser",
+    "url": "https://careers.lululemon.com/en_US/jobs?search=intern"
   }
 ]
