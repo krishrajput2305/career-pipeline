@@ -15,6 +15,8 @@ import csv
 import datetime
 import json
 import re
+import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 from urllib.parse import urljoin
@@ -26,7 +28,7 @@ UA = (
     "(KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 )
 STUDENT = re.compile(
-    r"\bintern|\bco-?op\b|\bstudent|\bsummer\s+20\d\d|\bstagiaire|\bplacement\b",
+    r"\bintern(s|ship|ships)?\b|\bco-?op\b|\bstudent|\bsummer\s+20\d\d|\bstagiaire\b",
     re.I,
 )
 JOB_LINK = re.compile(
@@ -34,18 +36,24 @@ JOB_LINK = re.compile(
     re.I,
 )
 NEXT_BUTTON = re.compile(r"^\s*(next|load more|show more|more jobs|view more)\b", re.I)
-SEARCH_TERMS = ["intern", "co-op", "student"]
+SEARCH_TERMS = ["intern"]
 
 
-def fetch_json(url, body=None):
+def fetch_json(url, body=None, tries=4):
     headers = {"User-Agent": UA, "Accept": "application/json"}
     data = None
     if body is not None:
         headers["Content-Type"] = "application/json"
         data = json.dumps(body).encode()
-    req = urllib.request.Request(url, data=data, headers=headers)
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        return json.load(resp)
+    for attempt in range(tries):
+        req = urllib.request.Request(url, data=data, headers=headers)
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                return json.load(resp)
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or attempt == tries - 1:
+                raise
+            time.sleep(15 * (attempt + 1))  # rate limited: wait, then retry
 
 
 def read_workday(t):
@@ -76,6 +84,7 @@ def read_workday(t):
             if len(posts) < 20:
                 break
             offset += 20
+            time.sleep(2)
     return jobs
 
 
@@ -98,6 +107,7 @@ def read_browser(page, url, max_pages=6):
         page.wait_for_load_state("networkidle", timeout=20000)
     except Exception:
         pass
+    page.wait_for_timeout(4000)  # give script-heavy pages time to draw their job list
     found = {}
     for _ in range(max_pages):
         for _ in range(4):
@@ -164,6 +174,7 @@ def main():
                 "student_roles_kept": len(kept),
                 "status": "ok" if jobs else "failed",
                 "error": error,
+                "sample_titles": [j["title"][:80] for j in jobs[:5]] if not kept else [],
             }
             log.append(entry)
             print(entry, flush=True)
