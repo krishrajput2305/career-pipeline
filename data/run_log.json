@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-17T17:21:36+00:00",
+  "run_at": "2026-12-17T17:28:04+00:00",
   "results": [
     {
       "company": "NVIDIA",
@@ -7,7 +7,8 @@
       "postings_found": 69,
       "student_roles_kept": 68,
       "status": "ok",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "error": "HTTPError: HTTP Error 429: Too Many Requests",
+      "sample_titles": []
     },
     {
       "company": "TD",
@@ -15,15 +16,17 @@
       "postings_found": 0,
       "student_roles_kept": 0,
       "status": "failed",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "error": "HTTPError: HTTP Error 429: Too Many Requests",
+      "sample_titles": []
     },
     {
       "company": "Stripe",
       "method": "greenhouse",
       "postings_found": 740,
-      "student_roles_kept": 28,
+      "student_roles_kept": 18,
       "status": "ok",
-      "error": ""
+      "error": "",
+      "sample_titles": []
     },
     {
       "company": "RBC",
@@ -31,15 +34,23 @@
       "postings_found": 12,
       "student_roles_kept": 0,
       "status": "ok",
-      "error": ""
+      "error": "",
+      "sample_titles": [
+        "2027 Global Markets Summer Analyst, Securitization Financing Portfolio Managment",
+        "2028 Capital Markets, Global Markets Sales & Trading Summer Analyst",
+        "2028 Global Markets Summer Associate, Equity Research",
+        "2028 Capital Markets, Global Investment Banking Summer Analyst - San Francisco T",
+        "2028 Capital Markets, Global Investment Banking Summer Analyst"
+      ]
     },
     {
       "company": "Deloitte Canada",
       "method": "browser",
       "postings_found": 10,
-      "student_roles_kept": 0,
+      "student_roles_kept": 1,
       "status": "ok",
-      "error": ""
+      "error": "",
+      "sample_titles": []
     },
     {
       "company": "Shopify",
@@ -47,7 +58,8 @@
       "postings_found": 0,
       "student_roles_kept": 0,
       "status": "failed",
-      "error": ""
+      "error": "",
+      "sample_titles": []
     },
     {
       "company": "Microsoft",
@@ -55,7 +67,12 @@
       "postings_found": 3,
       "student_roles_kept": 0,
       "status": "ok",
-      "error": ""
+      "error": "",
+      "sample_titles": [
+        "See details",
+        "See details",
+        "See details"
+      ]
     }
   ]
 }
