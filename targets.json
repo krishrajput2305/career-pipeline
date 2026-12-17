@@ -1,0 +1,44 @@
+[
+  {
+    "company": "NVIDIA",
+    "type": "workday",
+    "tenant": "nvidia",
+    "wd": "wd5",
+    "site": "NVIDIAExternalCareerSite",
+    "fallback_url": "https://jobs.nvidia.com/careers?query=intern"
+  },
+  {
+    "company": "TD",
+    "type": "workday",
+    "tenant": "td",
+    "wd": "wd3",
+    "site": "TD_Bank_Careers",
+    "fallback_url": "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers?q=intern"
+  },
+  {
+    "company": "Stripe",
+    "type": "greenhouse",
+    "board": "stripe",
+    "fallback_url": "https://stripe.com/jobs/search?query=intern"
+  },
+  {
+    "company": "RBC",
+    "type": "browser",
+    "url": "https://jobs.rbc.com/ca/en/c/rotational-programs-internships-jobs"
+  },
+  {
+    "company": "Deloitte Canada",
+    "type": "browser",
+    "url": "https://careers.deloitte.ca/go/Studentnew-graduate-opportunities/984400"
+  },
+  {
+    "company": "Shopify",
+    "type": "browser",
+    "url": "https://www.shopify.com/careers"
+  },
+  {
+    "company": "Microsoft",
+    "type": "browser",
+    "url": "https://careers.microsoft.com/students/"
+  }
+]
