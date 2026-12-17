@@ -35,8 +35,33 @@ JOB_LINK = re.compile(
     r"/jobs?/|/job-|/careers?/job|/position|/opening|jobid=|job_id=|/requisition",
     re.I,
 )
-NEXT_BUTTON = re.compile(r"^\s*(next|load more|show more|more jobs|view more)\b", re.I)
+NEXT_BUTTON = re.compile(r"^\s*(next|load more|show more|more jobs|view more|see more)\b", re.I)
 SEARCH_TERMS = ["intern"]
+
+
+def workday_posted(text):
+    """Turn Workday's 'Posted 3 Days Ago' into a date."""
+    today = datetime.date.today()
+    t = (text or "").lower()
+    if "today" in t:
+        return today.isoformat()
+    if "yesterday" in t:
+        return (today - datetime.timedelta(days=1)).isoformat()
+    m = re.search(r"(\d+)\+?\s*days?", t)
+    if m:
+        prefix = "before " if "+" in t else ""
+        return prefix + (today - datetime.timedelta(days=int(m.group(1)))).isoformat()
+    return text or ""
+
+
+def epoch_date(value):
+    try:
+        v = float(value)
+        if v > 1e12:
+            v /= 1000
+        return datetime.datetime.fromtimestamp(v, datetime.timezone.utc).date().isoformat()
+    except (TypeError, ValueError):
+        return str(value or "")
 
 
 def fetch_json(url, body=None, tries=4):
@@ -77,7 +102,7 @@ def read_workday(t):
                     {
                         "title": p.get("title", ""),
                         "location": p.get("locationsText", ""),
-                        "posted": p.get("postedOn", ""),
+                        "posted": workday_posted(p.get("postedOn", "")),
                         "link": link,
                     }
                 )
@@ -88,20 +113,77 @@ def read_workday(t):
     return jobs
 
 
+def _positions(data):
+    """Find the list of postings in an Eightfold response, whichever version it is."""
+    if isinstance(data, dict):
+        for key in ("positions", "data"):
+            val = data.get(key)
+            if isinstance(val, list):
+                return val, data.get("count")
+            if isinstance(val, dict):
+                return _positions(val)
+    return [], None
+
+
+def read_eightfold(t):
+    """Eightfold careers sites (NVIDIA): page through the job-search data 10 at a time."""
+    base, domain = t["base"], t["domain"]
+    endpoints = [
+        base + "/api/apply/v2/jobs?domain={d}&query={q}&start={s}&num=10&sort_by=relevance",
+        base + "/api/pcsx/search?domain={d}&query={q}&start={s}&num=10",
+    ]
+    last_error = None
+    for pattern in endpoints:
+        jobs, seen = [], set()
+        try:
+            for term in SEARCH_TERMS:
+                start = 0
+                while start < 1000:
+                    data = fetch_json(pattern.format(d=domain, q=term, s=start))
+                    posts, total = _positions(data)
+                    for p in posts:
+                        url = p.get("canonicalPositionUrl") or p.get("positionUrl") or f"/careers/job/{p.get('id')}"
+                        link = urljoin(base, url)
+                        if link in seen:
+                            continue
+                        seen.add(link)
+                        locs = p.get("locations") or []
+                        location = p.get("location") or ", ".join(
+                            l if isinstance(l, str) else str(l) for l in locs
+                        )
+                        jobs.append({
+                            "title": p.get("name") or p.get("title", ""),
+                            "location": location,
+                            "posted": epoch_date(p.get("t_create") or p.get("postedTs")),
+                            "link": link,
+                        })
+                    start += 10
+                    if not posts or (total is not None and start >= int(total)):
+                        break
+                    time.sleep(1)
+            if jobs:
+                return jobs
+        except Exception as e:
+            last_error = e
+    if last_error:
+        raise last_error
+    return []
+
+
 def read_greenhouse(t):
     data = fetch_json(f"https://boards-api.greenhouse.io/v1/boards/{t['board']}/jobs")
     return [
         {
             "title": j.get("title", ""),
             "location": (j.get("location") or {}).get("name", ""),
-            "posted": j.get("updated_at", ""),
+            "posted": (j.get("first_published") or j.get("updated_at") or "")[:10],
             "link": j.get("absolute_url", ""),
         }
         for j in data.get("jobs", [])
     ]
 
 
-def read_browser(page, url, max_pages=6):
+def read_browser(page, url, max_pages=25):
     page.goto(url, wait_until="domcontentloaded", timeout=60000)
     try:
         page.wait_for_load_state("networkidle", timeout=20000)
@@ -148,7 +230,9 @@ def main():
         for t in targets:
             method, jobs, error = t["type"], [], ""
             try:
-                if t["type"] == "workday":
+                if t["type"] == "eightfold":
+                    jobs = read_eightfold(t)
+                elif t["type"] == "workday":
                     jobs = read_workday(t)
                 elif t["type"] == "greenhouse":
                     jobs = read_greenhouse(t)
