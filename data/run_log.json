@@ -1,13 +1,13 @@
 {
-  "run_at": "2026-12-17T17:28:04+00:00",
+  "run_at": "2026-12-18T18:08:12+00:00",
   "results": [
     {
       "company": "NVIDIA",
-      "method": "workday + browser fallback",
-      "postings_found": 69,
-      "student_roles_kept": 68,
+      "method": "eightfold",
+      "postings_found": 274,
+      "student_roles_kept": 244,
       "status": "ok",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests",
+      "error": "",
       "sample_titles": []
     },
     {
@@ -22,8 +22,8 @@
     {
       "company": "Stripe",
       "method": "greenhouse",
-      "postings_found": 740,
-      "student_roles_kept": 18,
+      "postings_found": 743,
+      "student_roles_kept": 19,
       "status": "ok",
       "error": "",
       "sample_titles": []
@@ -32,16 +32,10 @@
       "company": "RBC",
       "method": "browser",
       "postings_found": 12,
-      "student_roles_kept": 0,
+      "student_roles_kept": 8,
       "status": "ok",
       "error": "",
-      "sample_titles": [
-        "2027 Global Markets Summer Analyst, Securitization Financing Portfolio Managment",
-        "2028 Capital Markets, Global Markets Sales & Trading Summer Analyst",
-        "2028 Global Markets Summer Associate, Equity Research",
-        "2028 Capital Markets, Global Investment Banking Summer Analyst - San Francisco T",
-        "2028 Capital Markets, Global Investment Banking Summer Analyst"
-      ]
+      "sample_titles": []
     },
     {
       "company": "Deloitte Canada",
@@ -73,6 +67,107 @@
         "See details",
         "See details"
       ]
+    },
+    {
+      "company": "KPMG Canada",
+      "method": "browser",
+      "postings_found": 0,
+      "student_roles_kept": 0,
+      "status": "failed",
+      "error": "TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://careers.kpmg.ca/students\", waiting until \"domcontentloaded\"\n",
+      "sample_titles": []
+    },
+    {
+      "company": "EY Canada",
+      "method": "browser",
+      "postings_found": 25,
+      "student_roles_kept": 0,
+      "status": "ok",
+      "error": "",
+      "sample_titles": [
+        "Staff Consultant - Risk, Process & Controls",
+        "Staff Consultant - Non Financial Risk",
+        "Conseiller, Risques - Processus et contr\u00f4les",
+        "Consultant bilingue (Fr-Ang), Gestion des risques non financiers | Services fina",
+        "Senior Consultant - Non-Financial Risk and Controls (French bilingual)"
+      ]
+    },
+    {
+      "company": "PwC Canada",
+      "method": "browser",
+      "postings_found": 10,
+      "student_roles_kept": 6,
+      "status": "ok",
+      "error": "",
+      "sample_titles": []
+    },
+    {
+      "company": "Accenture",
+      "method": "browser",
+      "postings_found": 1,
+      "student_roles_kept": 0,
+      "status": "ok",
+      "error": "",
+      "sample_titles": [
+        "Job Search"
+      ]
+    },
+    {
+      "company": "Capital One Canada",
+      "method": "browser",
+      "postings_found": 15,
+      "student_roles_kept": 0,
+      "status": "ok",
+      "error": "",
+      "sample_titles": [
+        "104770920784 12/18/2026 Sr. Business Analyst, AI Underwriting Infrastructure New",
+        "96216661216 12/17/2026 Principal Associate, Data Scientist - Cash Flow Underwrit",
+        "104770920688 12/18/2026 Sr. Business Analyst, Credit & Sales Intelligence McLean",
+        "104770920656 12/18/2026 Manager, Compliance Privacy Advisor Plano, TX",
+        "104479938096 12/11/2026 Full-stack Engineer 4 (TypeScript, Node.js) Richmond, VA"
+      ]
+    },
+    {
+      "company": "Teck Resources",
+      "method": "browser",
+      "postings_found": 5,
+      "student_roles_kept": 4,
+      "status": "ok",
+      "error": "",
+      "sample_titles": []
+    },
+    {
+      "company": "BMO",
+      "method": "browser",
+      "postings_found": 12,
+      "student_roles_kept": 3,
+      "status": "ok",
+      "error": "",
+      "sample_titles": []
+    },
+    {
+      "company": "TELUS",
+      "method": "browser",
+      "postings_found": 26,
+      "student_roles_kept": 0,
+      "status": "ok",
+      "error": "",
+      "sample_titles": [
+        "Search Agriculture & Consumer Goods jobs",
+        "Bilingual Business Analyst II - Pharmacy Operations",
+        "Director, Business Development (AI Growth & Expansion)",
+        "Bilingual Senior Project Manager",
+        "Manager-Payroll"
+      ]
+    },
+    {
+      "company": "lululemon",
+      "method": "browser",
+      "postings_found": 0,
+      "student_roles_kept": 0,
+      "status": "failed",
+      "error": "Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://careers.lululemon.com/en_US/jobs?search=intern\nCall log:\n  - navigating to \"https://careers.lululemon.com/en_US/jobs?search=intern\", waiting until \"domcontentloaded\"\n",
+      "sample_titles": []
     }
   ]
 }
