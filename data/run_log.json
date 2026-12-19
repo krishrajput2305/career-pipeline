@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-18T18:08:12+00:00",
+  "run_at": "2026-12-19T17:38:24+00:00",
   "results": [
     {
       "company": "NVIDIA",
       "method": "eightfold",
-      "postings_found": 274,
+      "postings_found": 273,
       "student_roles_kept": 244,
       "status": "ok",
       "error": "",
@@ -22,7 +22,7 @@
     {
       "company": "Stripe",
       "method": "greenhouse",
-      "postings_found": 743,
+      "postings_found": 741,
       "student_roles_kept": 19,
       "status": "ok",
       "error": "",
@@ -41,10 +41,16 @@
       "company": "Deloitte Canada",
       "method": "browser",
       "postings_found": 10,
-      "student_roles_kept": 1,
+      "student_roles_kept": 0,
       "status": "ok",
       "error": "",
-      "sample_titles": []
+      "sample_titles": [
+        "Analyst/Consultant, Transaction Diligence, Execution & Reporting - New Grad Fall",
+        "Analyst/Consultant, Valuations and Modelling - New Grad Fall 2027 - Multiple Loc",
+        "Strategy & Business Design - New Grad 2027 - Multiple Locations",
+        "Tech & Transformation - Human Capital - New Grad 2027 - Multiple Locations",
+        "Tech & Transformation - Customer - New Grad 2027 - Montreal"
+      ]
     },
     {
       "company": "Shopify",
@@ -116,16 +122,10 @@
       "company": "Capital One Canada",
       "method": "browser",
       "postings_found": 15,
-      "student_roles_kept": 0,
+      "student_roles_kept": 1,
       "status": "ok",
       "error": "",
-      "sample_titles": [
-        "104770920784 12/18/2026 Sr. Business Analyst, AI Underwriting Infrastructure New",
-        "96216661216 12/17/2026 Principal Associate, Data Scientist - Cash Flow Underwrit",
-        "104770920688 12/18/2026 Sr. Business Analyst, Credit & Sales Intelligence McLean",
-        "104770920656 12/18/2026 Manager, Compliance Privacy Advisor Plano, TX",
-        "104479938096 12/11/2026 Full-stack Engineer 4 (TypeScript, Node.js) Richmond, VA"
-      ]
+      "sample_titles": []
     },
     {
       "company": "Teck Resources",
