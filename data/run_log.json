@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-19T17:38:24+00:00",
+  "run_at": "2026-12-20T17:46:47+00:00",
   "results": [
     {
       "company": "NVIDIA",
       "method": "eightfold",
-      "postings_found": 273,
+      "postings_found": 272,
       "student_roles_kept": 244,
       "status": "ok",
       "error": "",
@@ -22,7 +22,7 @@
     {
       "company": "Stripe",
       "method": "greenhouse",
-      "postings_found": 741,
+      "postings_found": 740,
       "student_roles_kept": 19,
       "status": "ok",
       "error": "",
@@ -32,7 +32,7 @@
       "company": "RBC",
       "method": "browser",
       "postings_found": 12,
-      "student_roles_kept": 8,
+      "student_roles_kept": 9,
       "status": "ok",
       "error": "",
       "sample_titles": []
