@@ -1,11 +1,11 @@
 {
-  "run_at": "2026-12-20T17:46:47+00:00",
+  "run_at": "2026-12-21T21:41:04+00:00",
   "results": [
     {
       "company": "NVIDIA",
       "method": "eightfold",
-      "postings_found": 272,
-      "student_roles_kept": 244,
+      "postings_found": 270,
+      "student_roles_kept": 242,
       "status": "ok",
       "error": "",
       "sample_titles": []
@@ -22,8 +22,8 @@
     {
       "company": "Stripe",
       "method": "greenhouse",
-      "postings_found": 740,
-      "student_roles_kept": 19,
+      "postings_found": 733,
+      "student_roles_kept": 15,
       "status": "ok",
       "error": "",
       "sample_titles": []
@@ -32,7 +32,7 @@
       "company": "RBC",
       "method": "browser",
       "postings_found": 12,
-      "student_roles_kept": 9,
+      "student_roles_kept": 8,
       "status": "ok",
       "error": "",
       "sample_titles": []
@@ -45,11 +45,11 @@
       "status": "ok",
       "error": "",
       "sample_titles": [
-        "Analyst/Consultant, Transaction Diligence, Execution & Reporting - New Grad Fall",
+        "Analyste/Conseiller(\u00e8re), Juricomptabilit\u00e9 -Enqu\u00eates et diff\u00e9rends- Nouveaux dip",
+        "Tech & Transformation - Engineering - New Grad 2027 - Multiple Locations",
+        "Tech & Transformation - EAI&D- Op, Industry & Domain Sol - New Grad 2027- Multip",
         "Analyst/Consultant, Valuations and Modelling - New Grad Fall 2027 - Multiple Loc",
-        "Strategy & Business Design - New Grad 2027 - Multiple Locations",
-        "Tech & Transformation - Human Capital - New Grad 2027 - Multiple Locations",
-        "Tech & Transformation - Customer - New Grad 2027 - Montreal"
+        "Analyst/Consultant, Transaction Diligence, Execution & Reporting - New Grad Fall"
       ]
     },
     {
@@ -122,10 +122,16 @@
       "company": "Capital One Canada",
       "method": "browser",
       "postings_found": 15,
-      "student_roles_kept": 1,
+      "student_roles_kept": 0,
       "status": "ok",
       "error": "",
-      "sample_titles": []
+      "sample_titles": [
+        "104893142576 12/21/2026 Senior Staff Full Stack Engineer - Real-Time Systems & C",
+        "100673267040 09/15/2026 Senior Associate, Process Manager- Decision the Deal Pla",
+        "104491089472 12/11/2026 Sr. Associate, Product Management - US Card Platforms an",
+        "104892066576 12/21/2026 Manager, Counsel - Marketing: Card Partnerships McLean, ",
+        "104892066528 12/21/2026 Manager, Data Analysis - Card McLean, VA"
+      ]
     },
     {
       "company": "Teck Resources",
