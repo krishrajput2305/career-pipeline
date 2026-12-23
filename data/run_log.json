@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-22T19:55:30+00:00",
+  "run_at": "2026-12-23T19:36:54+00:00",
   "results": [
     {
       "company": "NVIDIA",
       "method": "eightfold",
-      "postings_found": 268,
+      "postings_found": 269,
       "student_roles_kept": 241,
       "status": "ok",
       "error": "",
@@ -13,16 +13,16 @@
     {
       "company": "TD",
       "method": "workday + browser fallback",
-      "postings_found": 0,
-      "student_roles_kept": 0,
-      "status": "failed",
+      "postings_found": 20,
+      "student_roles_kept": 6,
+      "status": "ok",
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
       "sample_titles": []
     },
     {
       "company": "Stripe",
       "method": "greenhouse",
-      "postings_found": 729,
+      "postings_found": 726,
       "student_roles_kept": 15,
       "status": "ok",
       "error": "",
@@ -32,7 +32,7 @@
       "company": "RBC",
       "method": "browser",
       "postings_found": 12,
-      "student_roles_kept": 8,
+      "student_roles_kept": 10,
       "status": "ok",
       "error": "",
       "sample_titles": []
@@ -47,9 +47,9 @@
       "sample_titles": [
         "Analyste/Conseiller(\u00e8re), Juricomptabilit\u00e9 -Enqu\u00eates et diff\u00e9rends- Nouveaux dip",
         "Tech & Transformation - EAI&D- Op, Industry & Domain Sol - New Grad 2027- Multip",
+        "Analyst/Consultant, Valuations and Modelling - New Grad Fall 2027 - Multiple Loc",
         "Analyst/Consultant, Transaction Diligence, Execution & Reporting - New Grad Fall",
-        "Tech & Transformation - Customer - New Grad 2027 - Montreal",
-        "Tech & Transformation - Human Capital - New Grad 2027 - Multiple Locations"
+        "Tech & Transformation - Customer - New Grad 2027 - Montreal"
       ]
     },
     {
@@ -126,17 +126,17 @@
       "status": "ok",
       "error": "",
       "sample_titles": [
-        "104391394272 12/09/2026 Senior Manager, Product Management- Workplace Experience",
-        "104934213744 12/22/2026 Staff Full-stack Engineer (Director IC) - Enterprise Dat",
-        "95383054256 12/01/2026 Senior Software Engineer - Full Stack Mexico City, Mexico",
-        "104179611600 12/04/2026 Full-stack Engineer 5 (Go, AWS) McLean, VA",
-        "102870322864 11/04/2026 Director - US Benefits Strategy McLean, VA"
+        "104972899872 12/23/2026 Senior Manager, Data Scientist McLean, VA",
+        "104972899824 12/23/2026 AML Sr. Investigator I - Sanctions Escalations McLean, V",
+        "102515127168 10/27/2026 Analyst, Specialty Underwriter and Portfolio Manager McL",
+        "104972899744 12/23/2026 Cloud Engineer 4 (Managing Individual Contributor) - Cor",
+        "104972899696 12/23/2026 Mobile Engineer 4 (iOS Engineer) New York, NY"
       ]
     },
     {
       "company": "Teck Resources",
       "method": "browser",
-      "postings_found": 4,
+      "postings_found": 5,
       "student_roles_kept": 3,
       "status": "ok",
       "error": "",
