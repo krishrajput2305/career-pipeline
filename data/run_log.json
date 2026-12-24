@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-23T19:36:54+00:00",
+  "run_at": "2026-12-24T19:31:51+00:00",
   "results": [
     {
       "company": "NVIDIA",
       "method": "eightfold",
-      "postings_found": 269,
+      "postings_found": 268,
       "student_roles_kept": 241,
       "status": "ok",
       "error": "",
@@ -22,7 +22,7 @@
     {
       "company": "Stripe",
       "method": "greenhouse",
-      "postings_found": 726,
+      "postings_found": 724,
       "student_roles_kept": 15,
       "status": "ok",
       "error": "",
@@ -32,7 +32,7 @@
       "company": "RBC",
       "method": "browser",
       "postings_found": 12,
-      "student_roles_kept": 10,
+      "student_roles_kept": 8,
       "status": "ok",
       "error": "",
       "sample_titles": []
@@ -41,16 +41,10 @@
       "company": "Deloitte Canada",
       "method": "browser",
       "postings_found": 10,
-      "student_roles_kept": 0,
+      "student_roles_kept": 1,
       "status": "ok",
       "error": "",
-      "sample_titles": [
-        "Analyste/Conseiller(\u00e8re), Juricomptabilit\u00e9 -Enqu\u00eates et diff\u00e9rends- Nouveaux dip",
-        "Tech & Transformation - EAI&D- Op, Industry & Domain Sol - New Grad 2027- Multip",
-        "Analyst/Consultant, Valuations and Modelling - New Grad Fall 2027 - Multiple Loc",
-        "Analyst/Consultant, Transaction Diligence, Execution & Reporting - New Grad Fall",
-        "Tech & Transformation - Customer - New Grad 2027 - Montreal"
-      ]
+      "sample_titles": []
     },
     {
       "company": "Shopify",
@@ -102,7 +96,7 @@
       "company": "PwC Canada",
       "method": "browser",
       "postings_found": 10,
-      "student_roles_kept": 6,
+      "student_roles_kept": 5,
       "status": "ok",
       "error": "",
       "sample_titles": []
@@ -126,11 +120,11 @@
       "status": "ok",
       "error": "",
       "sample_titles": [
-        "104972899872 12/23/2026 Senior Manager, Data Scientist McLean, VA",
-        "104972899824 12/23/2026 AML Sr. Investigator I - Sanctions Escalations McLean, V",
-        "102515127168 10/27/2026 Analyst, Specialty Underwriter and Portfolio Manager McL",
-        "104972899744 12/23/2026 Cloud Engineer 4 (Managing Individual Contributor) - Cor",
-        "104972899696 12/23/2026 Mobile Engineer 4 (iOS Engineer) New York, NY"
+        "105014996912 12/24/2026 Full-stack Engineer 5 McLean, VA",
+        "102515126448 12/24/2026 Full-stack Engineer 4 (Python, PySpark, AWS) Cambridge, ",
+        "100287040480 12/24/2026 Director - HR Operations and Risk Bengaluru, Karnataka",
+        "104987664512 12/23/2026 Associate, Tech Operations - Knowledge Management Plano,",
+        "104984621024 12/23/2026 Senior Business Analyst - Global Payment Network Riverwo"
       ]
     },
     {
