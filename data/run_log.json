@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-24T19:31:51+00:00",
+  "run_at": "2026-12-25T19:20:13+00:00",
   "results": [
     {
       "company": "NVIDIA",
@@ -13,16 +13,16 @@
     {
       "company": "TD",
       "method": "workday + browser fallback",
-      "postings_found": 20,
-      "student_roles_kept": 6,
-      "status": "ok",
+      "postings_found": 0,
+      "student_roles_kept": 0,
+      "status": "failed",
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
       "sample_titles": []
     },
     {
       "company": "Stripe",
       "method": "greenhouse",
-      "postings_found": 724,
+      "postings_found": 721,
       "student_roles_kept": 15,
       "status": "ok",
       "error": "",
@@ -32,7 +32,7 @@
       "company": "RBC",
       "method": "browser",
       "postings_found": 12,
-      "student_roles_kept": 8,
+      "student_roles_kept": 10,
       "status": "ok",
       "error": "",
       "sample_titles": []
@@ -122,9 +122,9 @@
       "sample_titles": [
         "105014996912 12/24/2026 Full-stack Engineer 5 McLean, VA",
         "102515126448 12/24/2026 Full-stack Engineer 4 (Python, PySpark, AWS) Cambridge, ",
-        "100287040480 12/24/2026 Director - HR Operations and Risk Bengaluru, Karnataka",
         "104987664512 12/23/2026 Associate, Tech Operations - Knowledge Management Plano,",
-        "104984621024 12/23/2026 Senior Business Analyst - Global Payment Network Riverwo"
+        "104984621024 12/23/2026 Senior Business Analyst - Global Payment Network Riverwo",
+        "101007328144 09/22/2026 Full-stack Engineer 5 (Senior Manager, IC) New York, NY"
       ]
     },
     {
