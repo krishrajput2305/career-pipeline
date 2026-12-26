@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-25T19:20:13+00:00",
+  "run_at": "2026-12-26T18:05:48+00:00",
   "results": [
     {
       "company": "NVIDIA",
@@ -32,7 +32,7 @@
       "company": "RBC",
       "method": "browser",
       "postings_found": 12,
-      "student_roles_kept": 10,
+      "student_roles_kept": 8,
       "status": "ok",
       "error": "",
       "sample_titles": []
@@ -41,10 +41,16 @@
       "company": "Deloitte Canada",
       "method": "browser",
       "postings_found": 10,
-      "student_roles_kept": 1,
+      "student_roles_kept": 0,
       "status": "ok",
       "error": "",
-      "sample_titles": []
+      "sample_titles": [
+        "T&T ETP (SCNO, SAP, ERP, Oracle, Finance, Tech Strat, ServiceNow) - New Grad 202",
+        "T&T - Cyber Strategy & Transformation - New Grad 2027",
+        "Senior Tax Analyst - Tax & Legal - New Grad 2027 - Multiple Locations",
+        "Tech & Transformation - Engineering - New Grad 2027 - Multiple Locations",
+        "Analyste/Conseiller(\u00e8re), Juricomptabilit\u00e9 -Enqu\u00eates et diff\u00e9rends- Nouveaux dip"
+      ]
     },
     {
       "company": "Shopify",
@@ -96,7 +102,7 @@
       "company": "PwC Canada",
       "method": "browser",
       "postings_found": 10,
-      "student_roles_kept": 5,
+      "student_roles_kept": 4,
       "status": "ok",
       "error": "",
       "sample_titles": []
