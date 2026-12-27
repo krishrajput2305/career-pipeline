@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-26T18:05:48+00:00",
+  "run_at": "2026-12-27T18:29:17+00:00",
   "results": [
     {
       "company": "NVIDIA",
@@ -22,7 +22,7 @@
     {
       "company": "Stripe",
       "method": "greenhouse",
-      "postings_found": 721,
+      "postings_found": 722,
       "student_roles_kept": 15,
       "status": "ok",
       "error": "",
@@ -32,7 +32,7 @@
       "company": "RBC",
       "method": "browser",
       "postings_found": 12,
-      "student_roles_kept": 8,
+      "student_roles_kept": 10,
       "status": "ok",
       "error": "",
       "sample_titles": []
@@ -41,16 +41,10 @@
       "company": "Deloitte Canada",
       "method": "browser",
       "postings_found": 10,
-      "student_roles_kept": 0,
+      "student_roles_kept": 1,
       "status": "ok",
       "error": "",
-      "sample_titles": [
-        "T&T ETP (SCNO, SAP, ERP, Oracle, Finance, Tech Strat, ServiceNow) - New Grad 202",
-        "T&T - Cyber Strategy & Transformation - New Grad 2027",
-        "Senior Tax Analyst - Tax & Legal - New Grad 2027 - Multiple Locations",
-        "Tech & Transformation - Engineering - New Grad 2027 - Multiple Locations",
-        "Analyste/Conseiller(\u00e8re), Juricomptabilit\u00e9 -Enqu\u00eates et diff\u00e9rends- Nouveaux dip"
-      ]
+      "sample_titles": []
     },
     {
       "company": "Shopify",
@@ -102,7 +96,7 @@
       "company": "PwC Canada",
       "method": "browser",
       "postings_found": 10,
-      "student_roles_kept": 4,
+      "student_roles_kept": 5,
       "status": "ok",
       "error": "",
       "sample_titles": []
@@ -126,11 +120,11 @@
       "status": "ok",
       "error": "",
       "sample_titles": [
-        "105014996912 12/24/2026 Full-stack Engineer 5 McLean, VA",
-        "102515126448 12/24/2026 Full-stack Engineer 4 (Python, PySpark, AWS) Cambridge, ",
-        "104987664512 12/23/2026 Associate, Tech Operations - Knowledge Management Plano,",
-        "104984621024 12/23/2026 Senior Business Analyst - Global Payment Network Riverwo",
-        "101007328144 09/22/2026 Full-stack Engineer 5 (Senior Manager, IC) New York, NY"
+        "104434790800 12/10/2026 Senior Associate, Product Manager, Small Business Bank D",
+        "101923347456 10/13/2026 Senior Manager, Product Manager-Retail Bank Platform Ena",
+        "104042552096 12/01/2026 Senior Associate, Product Manager, Customer Restrictions",
+        "104613599680 12/14/2026 Manager, Product Manager-Small Business Bank Associate N",
+        "104037568352 12/01/2026 Senior Manager, Product Manager Multi-User Experiences N"
       ]
     },
     {
