@@ -1,11 +1,11 @@
 {
-  "run_at": "2026-12-29T20:47:34+00:00",
+  "run_at": "2026-12-30T23:34:55+00:00",
   "results": [
     {
       "company": "NVIDIA",
       "method": "eightfold",
-      "postings_found": 192,
-      "student_roles_kept": 165,
+      "postings_found": 197,
+      "student_roles_kept": 171,
       "status": "ok",
       "error": "",
       "sample_titles": []
@@ -22,7 +22,7 @@
     {
       "company": "Stripe",
       "method": "greenhouse",
-      "postings_found": 720,
+      "postings_found": 718,
       "student_roles_kept": 15,
       "status": "ok",
       "error": "",
@@ -102,7 +102,7 @@
       "company": "PwC Canada",
       "method": "browser",
       "postings_found": 10,
-      "student_roles_kept": 5,
+      "student_roles_kept": 4,
       "status": "ok",
       "error": "",
       "sample_titles": []
@@ -126,18 +126,18 @@
       "status": "ok",
       "error": "",
       "sample_titles": [
-        "105212262144 12/29/2026 Full-stack Engineer 4 New York, NY",
-        "103533429760 12/29/2026 Part Time Branch Ambassador - Virginia Gateway Gainesvil",
-        "105212262080 12/29/2026 Site Reliability Engineer - CORE Technologies (VPNs, Pro",
-        "105212262048 12/29/2026 Senior Manager, Senior Counsel - Retail Bank Product & P",
-        "101089240784 12/29/2026 Full-stack Engineer 4 Plano, TX"
+        "101007327584 09/22/2026 Full-stack Engineer 4 (Python, Java) Richmond, VA",
+        "102591551888 10/29/2026 Full Stack Engineer 4 McLean, VA",
+        "102221099136 10/20/2026 Full Stack Engineer 5 Chicago, IL",
+        "101007327824 09/22/2026 Full-stack Engineer 5 (Go, TypeScript and Angular) Chica",
+        "101404679520 10/01/2026 Full Stack Engineer 4 (Java, AWS) Richmond, VA"
       ]
     },
     {
       "company": "Teck Resources",
       "method": "browser",
-      "postings_found": 5,
-      "student_roles_kept": 3,
+      "postings_found": 4,
+      "student_roles_kept": 2,
       "status": "ok",
       "error": "",
       "sample_titles": []
