@@ -1,11 +1,11 @@
 {
-  "run_at": "2026-12-30T23:34:55+00:00",
+  "run_at": "2026-12-31T20:33:31+00:00",
   "results": [
     {
       "company": "NVIDIA",
       "method": "eightfold",
-      "postings_found": 197,
-      "student_roles_kept": 171,
+      "postings_found": 195,
+      "student_roles_kept": 169,
       "status": "ok",
       "error": "",
       "sample_titles": []
@@ -13,16 +13,16 @@
     {
       "company": "TD",
       "method": "workday + browser fallback",
-      "postings_found": 0,
-      "student_roles_kept": 0,
-      "status": "failed",
+      "postings_found": 20,
+      "student_roles_kept": 6,
+      "status": "ok",
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
       "sample_titles": []
     },
     {
       "company": "Stripe",
       "method": "greenhouse",
-      "postings_found": 718,
+      "postings_found": 717,
       "student_roles_kept": 15,
       "status": "ok",
       "error": "",
@@ -32,7 +32,7 @@
       "company": "RBC",
       "method": "browser",
       "postings_found": 12,
-      "student_roles_kept": 10,
+      "student_roles_kept": 8,
       "status": "ok",
       "error": "",
       "sample_titles": []
@@ -41,16 +41,10 @@
       "company": "Deloitte Canada",
       "method": "browser",
       "postings_found": 10,
-      "student_roles_kept": 0,
+      "student_roles_kept": 1,
       "status": "ok",
       "error": "",
-      "sample_titles": [
-        "T&T ETP (SCNO, SAP, ERP, Oracle, Finance, Tech Strat, ServiceNow) - New Grad 202",
-        "T&T - Cyber Strategy & Transformation - New Grad 2027",
-        "Senior Tax Analyst - Tax & Legal - New Grad 2027 - Multiple Locations",
-        "Tech & Transformation - Engineering - New Grad 2027 - Multiple Locations",
-        "Analyste/Conseiller(\u00e8re), Juricomptabilit\u00e9 -Enqu\u00eates et diff\u00e9rends- Nouveaux dip"
-      ]
+      "sample_titles": []
     },
     {
       "company": "Shopify",
@@ -145,7 +139,7 @@
     {
       "company": "BMO",
       "method": "browser",
-      "postings_found": 36,
+      "postings_found": 34,
       "student_roles_kept": 15,
       "status": "ok",
       "error": "",
