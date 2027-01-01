@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-31T20:33:31+00:00",
+  "run_at": "2027-01-01T20:52:59+00:00",
   "results": [
     {
       "company": "NVIDIA",
@@ -13,9 +13,9 @@
     {
       "company": "TD",
       "method": "workday + browser fallback",
-      "postings_found": 20,
-      "student_roles_kept": 6,
-      "status": "ok",
+      "postings_found": 0,
+      "student_roles_kept": 0,
+      "status": "failed",
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
       "sample_titles": []
     },
@@ -120,11 +120,11 @@
       "status": "ok",
       "error": "",
       "sample_titles": [
-        "101007327584 09/22/2026 Full-stack Engineer 4 (Python, Java) Richmond, VA",
-        "102591551888 10/29/2026 Full Stack Engineer 4 McLean, VA",
-        "102221099136 10/20/2026 Full Stack Engineer 5 Chicago, IL",
-        "101007327824 09/22/2026 Full-stack Engineer 5 (Go, TypeScript and Angular) Chica",
-        "101404679520 10/01/2026 Full Stack Engineer 4 (Java, AWS) Richmond, VA"
+        "105311747840 01/01/2027 Lead Software Engineer - Full Stack Engineer Mexico City",
+        "105311747744 01/01/2027 Senior Software Engineer - Full Stack Mexico City, Mexic",
+        "101998138080 10/15/2026 Manager, Product Manager, Retail Bank Data McLean, VA",
+        "100950227936 12/31/2026 Full-stack Engineer 4 Cambridge, MA",
+        "101007327584 09/22/2026 Full-stack Engineer 4 (Python, Java) Richmond, VA"
       ]
     },
     {
